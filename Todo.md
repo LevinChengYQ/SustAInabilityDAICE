@@ -1,60 +1,60 @@
 # Project Plan: Responsible AI Framework & CivicTwin Demonstrator for Munich
 
-## 🌟 Core Presentation Stance (最重要的汇报立场)
-> ❌ **Do NOT say:** "We built an AI agent that solves Munich bureaucracy."
-> ✅ **INSTEAD say:** "We designed a responsible AI evaluation framework for Munich citizen services and used CivicTwin as a demonstrator to test how such a framework handles a complex, personalized, citizen-facing AI scenario."
+## Core Presentation Stance
+> **Do NOT say:** "We built an AI agent that solves Munich bureaucracy."
+> **INSTEAD say:** "We designed a responsible AI evaluation framework for Munich citizen services and used CivicTwin as a demonstrator to test how such a framework handles a complex, personalized, citizen-facing AI scenario."
 
 ---
 
-## 🎯 Friday Deliverables
+## Friday Deliverables
 
 | Deliverable | Priority | Content / Description |
 | :--- | :--- | :--- |
-| **Mission framing** | Must | 问题、目标群体、贡献、为什么不是单纯自动化 |
-| **AI governance framework** | Must | 用于评估 Munich AI use cases 的矩阵 |
-| **CivicTwin prototype** | Must | 可交互 demo：展示 citizen digital twin、任务分身、地图、官方来源、授权模式 |
-| **Architecture diagram** | Must | 系统整体架构：用户层、agent 层、数据层、governance 层 |
-| **Use case evaluation** | Must | 用 framework 评估 2-3 个 AI use cases，包括 CivicTwin |
-| **Sustainability accounting** | Should | AI 成本 vs 减少出行、纸张、重复咨询 |
-| **Risk & mitigation table** | Must | 法律、隐私、公平性、透明性、责任、生态风险 |
-| **Final slide deck** | Must | 周五可讲的完整 PPT |
-| **Speaking script** | Must | 每个人讲什么，Q&A 怎么答 |
-| **Backup screenshots** | Should | 防止 demo 当场打不开的备选方案 |
+| **Mission framing** | Must | Problem, target audience, contribution, why it is not just basic automation. |
+| **AI governance framework** | Must | Matrix for evaluating Munich AI use cases. |
+| **CivicTwin prototype** | Must | Interactive demo: showing citizen digital twin, task agents, maps, official sources, and consent modes. |
+| **Architecture diagram** | Must | Overall system architecture: user layer, agent layer, data layer, governance layer. |
+| **Use case evaluation** | Must | Evaluate 2-3 AI use cases using the framework, including CivicTwin. |
+| **Sustainability accounting** | Should | AI costs vs. reduced travel, paper, and repeated inquiries. |
+| **Risk & mitigation table** | Must | Legal, privacy, fairness, transparency, accountability, and ecological risks. |
+| **Final slide deck** | Must | Complete slide deck ready for the Friday presentation. |
+| **Speaking script** | Must | Who presents what, how to handle Q&A. |
+| **Backup screenshots** | Should | Fallback plan in case the live demo fails to open. |
 
 ---
 
 ## 1. Framework To-Do (Core of the Project)
 
 ### 1.1 Define Framework Purpose
-明确 framework 不是为了“推广 AI”，而是为了帮助 Munich 判断：可以做什么 AI、只能辅助人类的 AI、暂时不应该做的 AI、必须有额外监督的 AI。
+Clarify that the framework is not meant to "promote AI," but to help Munich decide: what AI is acceptable, what AI should only assist humans, what AI should be avoided for now, and what AI requires extra supervision.
 
 > **Mission Statement:**
 > The framework helps Munich evaluate AI use cases in citizen services according to legal risk, public value, fairness, accountability, transparency, workflow impact, and sustainability.
 
 ### 1.2 Define Evaluation Dimensions (7 Dimensions)
 *   **Legal Risk:** EU AI Act, GDPR, German administrative law, automated decision-making limits.
-*   **Citizen Impact:** 是否影响公共服务获取？是否影响 vulnerable groups？是否可能造成 exclusion？
-*   **Fairness & Accessibility:** 语言、国籍、数字能力、残障、移民身份。
-*   **Accountability & Human Oversight:** 谁最终负责？AI 是否只是建议？是否有人工复核和申诉路径？
-*   **Transparency:** 用户是否知道 AI 在参与？是否显示来源？是否解释推荐理由？
-*   **Administrative Value:** 是否减少 caseworker workload？减少重复咨询？提升流程清晰度？
-*   **Sustainability:** AI 推理成本、数据存储成本 vs. 减少出行、减少纸张、减少错误提交。
+*   **Citizen Impact:** Does it affect access to public services? Does it affect vulnerable groups? Could it cause exclusion?
+*   **Fairness & Accessibility:** Language, nationality, digital literacy, disability, immigration status.
+*   **Accountability & Human Oversight:** Who is ultimately responsible? Is the AI merely suggesting? Is there a path for human review and appeal?
+*   **Transparency:** Does the user know AI is involved? Are sources displayed? Are reasons for recommendations explained?
+*   **Administrative Value:** Does it reduce caseworker workload? Does it reduce repeated inquiries? Does it improve process clarity?
+*   **Sustainability:** AI inference costs and data storage costs vs. reduced travel, reduced paper, and reduced incorrect submissions.
 
 ### 1.3 Build Decision Matrix
-为每个维度设计 3-5 个 assessment questions（评分标准：Low/Medium/High Risk，或 1-5 分）。最终分类标准：
-*   🟢 **Green:** Low-risk, deployable with normal safeguards
-*   🟡 **Yellow:** Allowed only as human-assistance
-*   🟠 **Orange:** Pilot only with strict monitoring
-*   🔴 **Red:** Reject or postpone
+Design 3-5 assessment questions for each dimension (scoring criteria: Low/Medium/High Risk, or 1-5 score). Final classification criteria:
+*   **Green:** Low-risk, deployable with normal safeguards.
+*   **Yellow:** Allowed only as human-assistance.
+*   **Orange:** Pilot only with strict monitoring.
+*   **Red:** Reject or postpone.
 
 > **Key Principle:**
 > The higher the impact on legal rights or access to public services, the stronger the need for human oversight and official accountability.
 
 ### 1.4 Apply Framework to Use Cases (Evaluate 3 cases)
-1.  **AI ticket routing:** Low-Medium risk (主要帮助行政内部分类).
-2.  **AI response suggestion for caseworkers:** Medium risk (需要人工确认).
-3.  **CivicTwin citizen-facing assistant:** Medium-High risk (涉及个人资料、移民身份、语言、任务推荐).
-4.  *(Optional)* **Fully automated decision-making:** High risk/Reject (用来说明边界).
+1.  **AI ticket routing:** Low-Medium risk (Mainly helps with internal administrative routing).
+2.  **AI response suggestion for caseworkers:** Medium risk (Requires human confirmation).
+3.  **CivicTwin citizen-facing assistant:** Medium-High risk (Involves personal data, immigration status, language, and task recommendations).
+4.  *(Optional)* **Fully automated decision-making:** High risk/Reject (Used to illustrate boundaries).
 
 ---
 
@@ -64,27 +64,27 @@
 > A future-facing demonstrator that tests the framework under a complex, citizen-facing, personalized AI scenario.
 
 ### 2.1 Prototype Must-Haves
-*   **User Initialization:** 国籍、身份状态、主要行政任务、居住区域、偏好语言。
+*   **User Initialization:** Nationality, identity status, main administrative tasks, residential area, preferred language.
 *   **Consent Modes:**
-    *   *Ask-only:* 用户问才回答。
-    *   *Proactive:* 授权后主动监测 deadline、官方更新、appointment。
-*   **Mission Agents:** Registration agent, Residence permit agent, Tax ID agent, Health insurance / Student support agent, Mobility / Driver / Parking agent。
-*   **GIS City Map:** My Needs, Citizen Services, Mobility, Government, Sustainability。
-*   **Official Source Panel:** münchen.de links, official service pages, clear source display。
+    *   *Ask-only:* Answers only when the user explicitly asks.
+    *   *Proactive:* Actively monitors deadlines, official updates, and appointments after user authorization.
+*   **Mission Agents:** Registration agent, Residence permit agent, Tax ID agent, Health insurance / Student support agent, Mobility / Driver / Parking agent.
+*   **GIS City Map:** My Needs, Citizen Services, Mobility, Government, Sustainability.
+*   **Official Source Panel:** münchen.de links, official service pages, clear source display.
 *   **Feedback Module:** Was this process accurate? Was information outdated? Was explanation unclear?
 
 ### 2.2 Prototype Honesty (For the Presentation)
-汇报时需明确声明边界：
-*   当前 demo 使用 static rules，没有真正连接 Munich backend。
-*   没有自动预约或自动提交申请。
-*   Demo 的核心价值是展示 interaction logic 和 governance risks。
-*   真正部署需要：Official API, Identity system, RAG, Audit logs, Human oversight。
+Explicitly declare boundaries during the presentation:
+*   The current demo uses static rules and is not truly connected to the Munich backend.
+*   There are no automated appointments or automated application submissions.
+*   The core value of the demo is to showcase interaction logic and governance risks.
+*   Actual deployment requires: Official API, Identity system, RAG, Audit logs, Human oversight.
 
 ---
 
 ## 3. Architecture To-Do
 
-建议分为 6 层架构：
+Suggested 6-layer architecture:
 1.  **Citizen Interface Layer:** CivicTwin UI, multilingual interface, map, task agents, feedback.
 2.  **Consent & Identity Layer:** Profile data, consent mode, data minimization, local vs city-side data, withdrawal of consent.
 3.  **AI Agent Layer:** Task classification, retrieval, recommendation, risk warning, explanation generation.
@@ -96,7 +96,7 @@
 
 ## 4. Sustainability To-Do
 
-区分 **AI for sustainability** 和 **Sustainability of AI**。
+Distinguish between **AI for sustainability** and the **Sustainability of AI**.
 
 > **Principle:** CivicTwin should only be used where the social and administrative value justifies the ecological and governance cost.
 
